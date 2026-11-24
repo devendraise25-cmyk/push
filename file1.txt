@@ -1,4 +1,5 @@
 this is master file
 thisis feature branch
 second change in featur
-this is third change 
+this is third change feature
+this is second change in master
